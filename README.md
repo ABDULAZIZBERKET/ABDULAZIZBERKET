@@ -54,3 +54,13 @@ I build production-ready web applications, secure REST APIs, and layered busines
 
 - Expanding **[student-management-api](https://github.com/ABDULAZIZBERKET/student-management-api)** with Entity Framework Core persistence, response DTOs, and automated testing.
 - Building and refining full-stack **Next.js + .NET** web applications.
+
+---
+
+## Connect
+
+[![Email](https://img.shields.io/badge/Email-abdulazizbereket319%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulazizbereket319@gmail.com)
+[![Live Project](https://img.shields.io/badge/Live%20Project-Barakat%20Wholesale-000000?style=flat-square&logo=vercel&logoColor=white)](https://barakat-wholesale.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-ABDULAZIZBERKET-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ABDULAZIZBERKET)
+
+*Open to Full-Stack Software Engineering opportunities (TypeScript / React / Next.js & C# / .NET).*
